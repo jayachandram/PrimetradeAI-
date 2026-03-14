@@ -1,45 +1,68 @@
 # Bitcoin Market Sentiment vs Trader Performance Analysis
 
 ## Overview
+This project analyses the relationship between **Bitcoin market sentiment** and **trader performance** using historical trading data and the Bitcoin **Fear & Greed Index**.
 
-This project analyses the relationship between Bitcoin market sentiment and trader performance using two datasets:
+The goal is to understand how **market psychology influences trading profitability, risk-taking behaviour, and strategy performance**.
 
-1. Bitcoin Fear & Greed Index (market sentiment indicator)
-2. Hyperliquid historical trader data
+An **interactive analytics dashboard** was built using **Python, Plotly, and Dash** to visualise insights from the data.
 
-The objective is to explore whether market sentiment influences trader behaviour, profitability, and trading risk.
+---
+
+## Project Objectives
+
+- Analyse the impact of **market sentiment on trading profitability**
+- Understand **trader behaviour during different sentiment regimes**
+- Visualise **trading performance metrics**
+- Build an **interactive data analytics dashboard**
 
 ---
 
 ## Datasets Used
 
-### 1. Fear & Greed Index Dataset
+### 1. Bitcoin Fear & Greed Index Dataset
 
-Contains daily Bitcoin market sentiment.
+Represents **market sentiment for Bitcoin** on a daily basis.
 
-Columns:
+#### Columns
 
-* timestamp
-* value (0–100 sentiment score)
-* classification (Extreme Fear, Fear, Neutral, Greed, Extreme Greed)
-* date
+| Column | Description |
+|------|-------------|
+| timestamp | Time of sentiment data |
+| value | Sentiment score (0–100) |
+| classification | Market sentiment category |
+| date | Extracted date |
+
+#### Sentiment Categories
+
+- Extreme Fear  
+- Fear  
+- Neutral  
+- Greed  
+- Extreme Greed  
+
+---
 
 ### 2. Hyperliquid Historical Trading Dataset
 
-Contains executed trades with information such as:
+Contains **historical trading activity data**.
 
-* account
-* coin
-* execution price
-* size tokens
-* size USD
-* side (buy/sell)
-* timestamp
-* start position
-* closed PnL
-* transaction hash
-* trade ID
-* fees
+#### Columns
+
+| Column | Description |
+|------|-------------|
+| account | Trader wallet |
+| coin | Traded asset |
+| execution price | Trade execution price |
+| size tokens | Trade size in tokens |
+| size USD | Trade value in USD |
+| side | Buy / Sell |
+| timestamp | Trade execution time |
+| start position | Position value |
+| closed PnL | Profit or Loss |
+| transaction hash | Blockchain reference |
+| trade ID | Trade identifier |
+| fees | Transaction fees |
 
 ---
 
@@ -47,75 +70,71 @@ Contains executed trades with information such as:
 
 ### Data Preparation
 
-* Loaded both datasets using Python (Pandas)
-* Converted timestamps to datetime format
-* Extracted trade date
-* Merged trading data with market sentiment using date
+- Loaded datasets using **Pandas**
+- Converted timestamps into **datetime format**
+- Extracted trading **date**
+- Merged trading data with **market sentiment dataset**
+
+---
 
 ### Feature Engineering
 
 Created additional analytical features:
 
-* win/loss indicator
-* profit ratio
-* trade value
-
-### Exploratory Data Analysis
-
-Performed analysis including:
-
-* sentiment distribution
-* profit distribution across sentiment classes
-* buy vs sell performance
-* trade size behaviour
-* sentiment score vs profit correlation
-* time-series analysis of trading profits
+- **Win / Loss indicator**
+- **Cumulative profit**
+- **Rolling average profit**
+- **Trade distribution metrics**
+- **Sentiment-based performance indicators**
 
 ---
 
-## Visualisation & Dashboard
+## Interactive Dashboard
 
-A Power BI dashboard was built to present insights interactively.
+A **Python interactive dashboard** was created using **Plotly and Dash** to explore insights.
 
-Key visuals include:
+### Key Visualisations
 
-* sentiment distribution
-* profit by sentiment classification
-* buy vs sell profitability
-* trade size behaviour across sentiment conditions
-* fear–greed score vs profit scatter plot
-* daily profit trends
+- Profit distribution by market sentiment
+- Average profit across sentiment classes
+- Buy vs Sell performance analysis
+- Trade distribution across sentiment regimes
+- Fear & Greed index time-series trend
+- Cumulative trading profit curve
+- Profit distribution histogram
+- Profit density heatmap
+- Win-rate by market sentiment
+- Rolling average profit analysis
+
+The dashboard allows exploration of **trading behaviour under different market conditions**.
 
 ---
 
 ## Key Insights
 
-* Trader profitability varies across sentiment regimes.
-* Fear markets show higher average profitability compared to extreme greed periods.
-* Trade sizes tend to increase during greed conditions, suggesting increased risk-taking behaviour.
-* Certain traders consistently outperform across different sentiment environments.
+- **Trader profitability varies significantly across sentiment regimes.**
+- **Fear markets tend to produce higher average profits.**
+- **Greed markets show increased trade size and risk-taking behaviour.**
+- **Trader performance consistency differs across sentiment cycles.**
+- **Market psychology strongly influences trading decisions.**
 
 ---
 
-## Tools Used
+## Tech Stack
 
-Python
-Pandas
-Matplotlib / Seaborn
-Power BI
-
----
-
-## Files Included
-
-* `analysis.ipynb` – data cleaning, analysis and visualisation
-* `dashboard.pbix` – Power BI interactive dashboard
-* `README.md` – project documentation
-* `Resume.pdf` – candidate resume
+| Category | Tools |
+|------|------|
+| Programming | Python |
+| Data Processing | Pandas |
+| Visualisation | Plotly |
+| Dashboard | Dash |
+| Analysis | Jupyter Notebook |
 
 ---
 
-## Author
+## Installation
 
-Mandapaka Jaya Chandra
-B.Tech Student – Data Science & AI Enthusiast
+Clone the repository:
+
+```bash
+git clone https://github.com/jayachandram/PrimetradeAI-.git
